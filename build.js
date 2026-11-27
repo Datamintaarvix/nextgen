@@ -121,7 +121,7 @@ if (!fs.existsSync(publicDir)) {
 
 // Mirror entrypoints into public for environments requiring explicit public directory
 try {
-  ['index.html', 'admin.html', 'script.js', 'logo.jpeg', 'h1.jpg', 'h2.jpg', 'about.png', 'sam.png', 'vid1.mp4'].forEach(f => {
+  ['index.html', 'admin.html', 'script.js', 'style.css', 'updates.css', 'logo.jpeg', 'h1.jpg', 'h2.jpg', 'about.png', 'sam.png', 'vid1.mp4'].forEach(f => {
     const src = path.join(__dirname, f);
     const dest = path.join(publicDir, f);
     if (fs.existsSync(src)) {
